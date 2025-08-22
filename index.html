@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ni Hao — Centro Educativo Integral</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/logo.png" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="glass sticky">
+    <div class="container nav">
+      <a class="brand" href="#">
+        <img src="assets/logo.png" alt="Logo Ni Hao" />
+        <span class="brand-text">Ni Hao</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#quienes">Quiénes Somos</a></li>
+          <li><a href="#contacto" class="btn pill">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Aprender es una aventura 🐼</h1>
+      <p>Idiomas, creatividad y valores en un ambiente seguro y divertido.</p>
+      <div class="cta-row">
+        <a href="#contacto" class="btn primary">Agendar visita</a>
+        <a href="#quienes" class="btn ghost">Conoce más</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiénes Somos -->
+  <section id="quienes" class="section">
+    <div class="container grid-2">
+      <div class="card glass">
+        <h2>Quiénes Somos</h2>
+        <p>
+          En <strong>Ni Hao</strong> creemos que cada niño aprende mejor
+          cuando se siente acompañado. Integramos metodologías activas,
+          juegos y proyectos para desarrollar habilidades lingüísticas,
+          socioemocionales y de pensamiento.
+        </p>
+        <ul class="bullets">
+          <li>Programas por edades y niveles</li>
+          <li>Docentes capacitados y cercanos</li>
+          <li>Aprendizaje significativo y lúdico</li>
+        </ul>
+      </div>
+      <div class="card glass highlight">
+        <h3>Nuestro enfoque</h3>
+        <p>
+          Mezclamos <em>aprendizaje de idiomas</em> (chino/inglés) con artes,
+          ciencia y tecnología. Nuestro espacio es seguro, inclusivo y
+          diseñado para la curiosidad.
+        </p>
+        <div class="tags">
+          <span class="tag t-blue">Chino</span>
+          <span class="tag t-green">Inglés</span>
+          <span class="tag t-pink">Arte</span>
+          <span class="tag t-orange">STEM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section section-alt">
+    <div class="container grid-2">
+      <div class="card glass">
+        <h2>Contacto</h2>
+        <p>¿Quieres información o una clase de prueba? ¡Escríbenos!</p>
+        <form id="form-contacto" class="form">
+          <div class="field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+          </div>
+          <div class="field">
+            <label for="correo">Correo</label>
+            <input id="correo" name="correo" type="email" placeholder="tucorreo@ejemplo.com" required />
+          </div>
+          <div class="field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué necesitas" required></textarea>
+          </div>
+          <button class="btn primary" type="submit">Enviar</button>
+        </form>
+      </div>
+
+      <div class="card glass info">
+        <h3>Ubicación & Horarios</h3>
+        <p><strong>Centro Educativo Integral Ni Hao</strong></p>
+        <p>Lunes a Viernes · 8:00 — 17:00</p>
+        <div class="mini-map">
+          <!-- Caja decorativa; si luego quieres, aquí puedes incrustar un iframe de mapa -->
+          <span>Mapa</span>
+        </div>
+        <p class="small">También atendemos por WhatsApp y redes sociales.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Ni Hao — Centro Educativo Integral</p>
+      <nav class="footer-nav">
+        <a href="#hero">Inicio</a>
+        <a href="#quienes">Quiénes Somos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
